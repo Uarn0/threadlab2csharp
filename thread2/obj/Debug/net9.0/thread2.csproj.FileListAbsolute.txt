@@ -1,0 +1,14 @@
+C:\theory_game\thread2\thread2\bin\Debug\net9.0\thread2.exe
+C:\theory_game\thread2\thread2\bin\Debug\net9.0\thread2.deps.json
+C:\theory_game\thread2\thread2\bin\Debug\net9.0\thread2.runtimeconfig.json
+C:\theory_game\thread2\thread2\bin\Debug\net9.0\thread2.dll
+C:\theory_game\thread2\thread2\bin\Debug\net9.0\thread2.pdb
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\thread2.GeneratedMSBuildEditorConfig.editorconfig
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\thread2.AssemblyInfoInputs.cache
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\thread2.AssemblyInfo.cs
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\thread2.csproj.CoreCompileInputs.cache
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\thread2.dll
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\refint\thread2.dll
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\thread2.pdb
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\thread2.genruntimeconfig.cache
+C:\theory_game\thread2\thread2\obj\Debug\net9.0\ref\thread2.dll
